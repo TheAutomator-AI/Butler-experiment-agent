@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Raja 3D banner">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#00b4d8"/>
+      <stop offset="50%" stop-color="#7209b7"/>
+      <stop offset="100%" stop-color="#ff4d6d"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="f1" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background subtle radial -->
+  <rect width="100%" height="100%" fill="#0f1724" />
+  <ellipse cx="600" cy="80" rx="520" ry="120" fill="url(#g1)" opacity="0.06" />
+
+  <!-- 3D extrusion layers (back to front) -->
+  <g font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="120" text-rendering="geometricPrecision">
+    <!-- Back shadow layer (slightly offset, darker) -->
+    <text x="120" y="150" fill="#06070a" transform="skewX(-12)" style="letter-spacing:2px;" filter="url(#f1)">Raja</text>
+    <!-- Extrusion slices to create 3D feel -->
+    <g transform="translate(6,-6) skewX(-12)" opacity="0.14">
+      <text x="120" y="150" fill="#000000">Raja</text>
+    </g>
+    <g transform="translate(12,-12) skewX(-12)" opacity="0.08">
+      <text x="120" y="150" fill="#000000">Raja</text>
+    </g>
+
+    <!-- Main gradient face -->
+    <text x="120" y="150" fill="url(#g1)" transform="skewX(-12)" style="letter-spacing:2px;">
+      Raja
+    </text>
+
+    <!-- Gloss highlight -->
+    <g opacity="0.9" transform="translate(0,-18) skewX(-12)">
+      <text x="120" y="150" fill="url(#g2)" style="letter-spacing:2px;">
+        Raja
+      </text>
+    </g>
+
+    <!-- Edge stroke for crispness -->
+    <text x="120" y="150" fill="none" stroke="#0b1220" stroke-width="2.5" transform="skewX(-12)" style="letter-spacing:2px;">
+      Raja
+    </text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="120" y="200" fill="#94a3b8" font-family="Inter, Roboto, Arial" font-size="18">Butler — experimental harness for LLM marketplace research</text>
+
+  <!-- Small credit -->
+  <text x="990" y="242" fill="#94a3b8" font-family="Inter, Roboto, Arial" font-size="12" text-anchor="end">Created for Raja</text>
+</svg>
