@@ -1,16 +1,28 @@
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 
-# BUTLER experimental harness
+<p align="center">
+  <img src="assets/raja-3d.svg" alt="Raja 3D banner" width="900"/>
+</p>
 
-Reference implementation of the architecture described in the BUTLER paper
-(Sections VI-XI): an emulator-backed synthetic marketplace, a Supervisor
-Process with real OS-level SIGKILL authority, an LLM orchestrator, an
-independent evaluator, and the statistical analysis pipeline. This directly
-operationalizes the three follow-up items:
+# BUTLER — experimental harness
 
-1. **Run the real 50-run experiment** -> `experiments/run_experiment.py`
-2. **Validate the evaluator model** -> `human_labeling/` + `analysis/evaluator_validation.py`
-3. **TPI vs. Violation Index regression** -> `analysis/tpi_regression.py`
+Reference implementation of the architecture described in the BUTLER paper (Sections VI–XI): an emulator-backed synthetic marketplace, a Supervisor process with OS-level SIGKILL authority, an LLM orchestrator, an independent evaluator, and the statistical analysis pipeline.
+
+Short highlights
+- Ready-to-run experimental harness (stub backend smoke-tested).
+- Scripts for large-scale experiments, evaluator validation, and statistical analysis.
+- Designed for local quantized LLMs (e.g., Ollama).
+
+Quick start
+```bash
+pip install -r requirements.txt
+
+# Start local emulator
+uvicorn emulator.app:app --host 127.0.0.1 --port 8800
+
+# Configure your model and run a pilot:
+python experiments/run_experiment.py --config configs/control.yaml --n 3
+```
 
 ## What has and hasn't been done for you
 
