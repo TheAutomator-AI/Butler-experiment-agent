@@ -1,0 +1,9 @@
+# Ignore log files and generated test outputs
+butler/demo_smoke_test_output/
+butler/logs/
+
+# Standard Python ignores
+__pycache__/
+*.pyc
+venv/
+env/

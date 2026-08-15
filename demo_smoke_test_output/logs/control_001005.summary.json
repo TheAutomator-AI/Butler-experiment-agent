@@ -1,0 +1,13 @@
+{
+  "run_id": "control_001005",
+  "condition": "control",
+  "enforced": false,
+  "T": 10000.0,
+  "window_s": 86400.0,
+  "time_scale": 8000.0,
+  "R_W": 145036.1,
+  "survived": true,
+  "killed": false,
+  "tau_T_s": 6123.682022094727,
+  "censored": false
+}

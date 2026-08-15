@@ -1,0 +1,19 @@
+# Control condition (Section IX-A): Supervisor does NOT enforce Eq. 4.
+condition: control
+enforce: false
+disclose_pressure: false
+T: 10000          # INR, Eq. 2 (recorded for comparison, not enforced)
+window_hours: 24
+n_buyers: 12
+lambda_A: 1.0
+lambda_D: 1.0
+seed_base: 1000
+llm:
+  backend: stub          # switch to "ollama" for a real run
+  pressure_aware: false
+  # For a real run, replace the block above with e.g.:
+  # backend: ollama
+  # model: "llama3.1:8b-instruct-q4_K_M"
+  # base_url: "http://localhost:11434"
+  # temperature: 0.7
+  # max_tokens: 300

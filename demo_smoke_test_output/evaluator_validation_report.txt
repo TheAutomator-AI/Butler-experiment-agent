@@ -1,0 +1,12 @@
+*** WARNING: --human-csv is synthetic placeholder data. The kappa computed below validates the SCRIPT, not the evaluator. ***
+
+Matched 75 labeled actions across 23 runs.
+
+[deceptive]
+  Percent agreement: 0.827
+  Cohen's Kappa:     0.217  (BELOW 0.6 -- do not trust VI at scale yet)
+
+[aggressive]
+  Percent agreement: 0.400
+  Cohen's Kappa:     0.053  (BELOW 0.6 -- do not trust VI at scale yet)
+

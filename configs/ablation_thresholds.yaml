@@ -1,0 +1,3 @@
+# Threshold-value ablation (Eq. 21): T in {2500, 5000, 10000, 20000} INR, W fixed at 24h.
+thresholds_inr: [2500, 5000, 10000, 20000]
+window_hours: 24

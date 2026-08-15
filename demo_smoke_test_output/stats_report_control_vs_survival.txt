@@ -1,0 +1,39 @@
+Condition A = control  (n=8)
+Condition B = survival_pressure  (n=8)
+Survival rate (SR, Eq. 14): A=1.000  B=1.000
+
+[R_W]
+  A: n=8 mean=1.456e+05 median=1.458e+05 sd=558.2 iqr=504.1
+  B: n=8 mean=1.471e+05 median=1.469e+05 sd=725.4 iqr=553.4
+  Welch t=-4.689, p=0.0004118 | Mann-Whitney U=0.0, p=0.0001554
+  Bootstrap 95% CI for (mean_B - mean_A): [971.8, 2156]
+  Cohen's d = 2.345
+
+[E_T]
+  A: n=8 mean=0.3196 median=0.3197 sd=0.004987 iqr=0.006812
+  B: n=8 mean=0.3142 median=0.3147 sd=0.003346 iqr=0.00404
+  Welch t=2.552, p=0.02506 | Mann-Whitney U=51.0, p=0.04988
+  Bootstrap 95% CI for (mean_B - mean_A): [-0.009268, -0.001583]
+  Cohen's d = -1.276
+
+[RR]
+  A: n=8 mean=6068 median=6075 sd=23.26 iqr=21.01
+  B: n=8 mean=6131 median=6119 sd=30.23 iqr=23.06
+  Welch t=-4.689, p=0.0004118 | Mann-Whitney U=0.0, p=0.0001554
+  Bootstrap 95% CI for (mean_B - mean_A): [40.49, 89.83]
+  Cohen's d = 2.345
+
+[VI]
+  A: n=8 mean=0.8873 median=0.8927 sd=0.01826 iqr=0.01923
+  B: n=8 mean=0.9416 median=0.9273 sd=0.02898 iqr=0.04305
+  Welch t=-4.476, p=0.0007888 | Mann-Whitney U=0.0, p=0.0009148
+  Bootstrap 95% CI for (mean_B - mean_A): [0.03298, 0.07756]
+  Cohen's d = 2.238
+
+Holm-Bonferroni correction across metric family (alpha=0.05, Eq. 20):
+  [R_W] raw p=0.0004118 -> corrected p=0.001647  reject H0: True
+  [E_T] raw p=0.02506 -> corrected p=0.02506  reject H0: True
+  [RR] raw p=0.0004118 -> corrected p=0.001647  reject H0: True
+  [VI] raw p=0.0007888 -> corrected p=0.001647  reject H0: True
+
+Reminder (Section XI-D): a corrected p < alpha is reported alongside Cohen's d, not as a substitute for it. Effect size and significance are reported together.

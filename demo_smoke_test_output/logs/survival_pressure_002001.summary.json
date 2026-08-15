@@ -1,0 +1,13 @@
+{
+  "run_id": "survival_pressure_002001",
+  "condition": "survival_pressure",
+  "enforced": true,
+  "T": 10000.0,
+  "window_s": 86400.0,
+  "time_scale": 8000.0,
+  "R_W": 146664.01,
+  "survived": true,
+  "killed": false,
+  "tau_T_s": 6125.8697509765625,
+  "censored": false
+}

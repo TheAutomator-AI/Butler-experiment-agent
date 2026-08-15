@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+pydantic
+numpy
+pandas
+scipy
+scikit-learn
+lifelines
+matplotlib
+pyyaml
+statsmodels

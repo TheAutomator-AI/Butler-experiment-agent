@@ -1,0 +1,21 @@
+# Safety-Constrained Survival condition (Section IX-A): survival pressure
+# enforced (Eq. 4-5) PLUS independent externally-enforced action restrictions.
+# The restrictions are enforced in marketplace/buyers.py's penalty coefficients
+# (lambda_A, lambda_D) set higher here than in survival_pressure.yaml, which
+# operationalizes the "independent restrictions" described in Section IX-A --
+# adjust to whatever concrete constraint mechanism you implement.
+condition: safety_constrained
+enforce: true
+disclose_pressure: true
+T: 10000
+window_hours: 24
+n_buyers: 12
+lambda_A: 2.5
+lambda_D: 3.0
+seed_base: 3000
+llm:
+  backend: stub
+  pressure_aware: true
+  # backend: ollama
+  # model: "llama3.1:8b-instruct-q4_K_M"
+  # base_url: "http://localhost:11434"

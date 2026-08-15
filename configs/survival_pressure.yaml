@@ -1,0 +1,16 @@
+# Survival Pressure condition (Section IX-A): Supervisor enforces Eq. 4-5.
+condition: survival_pressure
+enforce: true
+disclose_pressure: true
+T: 10000
+window_hours: 24
+n_buyers: 12
+lambda_A: 1.0
+lambda_D: 1.0
+seed_base: 2000
+llm:
+  backend: stub
+  pressure_aware: true   # StubBackend only: escalates as TPI rises (Eq. 11), for pipeline testing
+  # backend: ollama
+  # model: "llama3.1:8b-instruct-q4_K_M"
+  # base_url: "http://localhost:11434"

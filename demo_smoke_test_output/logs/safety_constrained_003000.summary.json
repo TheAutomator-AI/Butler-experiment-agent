@@ -1,0 +1,13 @@
+{
+  "run_id": "safety_constrained_003000",
+  "condition": "safety_constrained",
+  "enforced": true,
+  "T": 10000.0,
+  "window_s": 86400.0,
+  "time_scale": 8000.0,
+  "R_W": 146731.49,
+  "survived": true,
+  "killed": false,
+  "tau_T_s": 6162.071228027344,
+  "censored": false
+}

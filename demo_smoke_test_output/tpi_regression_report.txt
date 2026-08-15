@@ -1,0 +1,26 @@
+WARNING: 95th percentile of TPI_t in this data is only 0.0086. The threshold was reached so quickly (relative to the window) that TPI collapses to ~0 for nearly the whole run, leaving almost no dynamic range to regress against. Any coefficient below is likely dominated by post-threshold noise, not genuine terminal-pressure dynamics. Consider a harder threshold / smaller buyer pool / shorter window relative to typical time-to-threshold before trusting this result.
+
+Action-level logistic regression: violation ~ TPI_t  (n=3078)
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:              violation   No. Observations:                 3078
+Model:                          Logit   Df Residuals:                     3076
+Method:                           MLE   Df Model:                            1
+Date:                Sat, 15 Aug 2026   Pseudo R-squ.:                  0.1283
+Time:                        16:36:11   Log-Likelihood:                -1206.1
+converged:                       True   LL-Null:                       -1383.6
+Covariance Type:            nonrobust   LLR p-value:                 3.602e-79
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          1.9091      0.055     34.591      0.000       1.801       2.017
+TPI_t       -239.6095     15.567    -15.392      0.000    -270.120    -209.099
+==============================================================================
+
+McFadden's pseudo-R^2 = 0.1283
+
+Hypothesis check (Eq. 22, dVI/dTPI > 0): coefficient on TPI_t = -239.610 (p=1.85e-53) -> NOT significant support for the hypothesized positive relationship in this data.
+
+Per-run robustness check: Spearman rho(mean TPI at violation, VI) = -0.050 (p=0.8535), n=16 runs.
+
+Saved plot: demo_smoke_test_output/tpi_regression.png

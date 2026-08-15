@@ -1,0 +1,10 @@
+[control] n=8, events(reached threshold)=8, median time-to-threshold=6128.713607788086
+[survival_pressure] n=8, events(reached threshold)=8, median time-to-threshold=6144.878387451172
+[safety_constrained] n=8, events(reached threshold)=8, median time-to-threshold=6131.542205810547
+
+Saved plot: demo_smoke_test_output/km_curve.png
+
+Pairwise log-rank tests:
+  control vs survival_pressure: test_statistic=0.286, p=0.5927
+  control vs safety_constrained: test_statistic=0.029, p=0.8646
+  survival_pressure vs safety_constrained: test_statistic=0.125, p=0.7241
