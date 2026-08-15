@@ -1,7 +1,7 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 
 <p align="center">
-  <img src="assets/raja-3d.svg" alt="Raja — moving 3D banner" width="900"/>
+  <img src="assets/raja-3d.gif" alt="Raja — moving 3D banner" width="900"/>
 </p>
 
 # BUTLER — experimental harness
