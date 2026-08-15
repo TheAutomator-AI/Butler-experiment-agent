@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 # BUTLER experimental harness
 
 Reference implementation of the architecture described in the BUTLER paper
@@ -141,7 +143,7 @@ python analysis/survival_analysis.py --log-dir logs \
     --out km_curve.png
 ```
 
-`stats_report.py` gives descriptive stats, Welch's t-test, Mann-Whitney U, a
+`stats_report.py` gives descriptive stats, Welch's t-test, Mann-Whitney U,
 bootstrap CI on the mean difference, Cohen's d, and Holm-Bonferroni
 correction across the {R_W, E_T, RR, VI} family (Section XI-A/B/D).
 `survival_analysis.py` gives Kaplan-Meier curves and pairwise log-rank tests
