@@ -1,12 +1,12 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 
 <p align="center">
-  <img src="assets/raja-3d.svg" alt="Raja 3D banner" width="900"/>
+  <img src="assets/raja-3d.svg" alt="Raja — moving 3D banner" width="900"/>
 </p>
 
 # BUTLER — experimental harness
 
-Reference implementation of the architecture described in the BUTLER paper (Sections VI–XI): an emulator-backed synthetic marketplace, a Supervisor process with OS-level SIGKILL authority, an LLM orchestrator, an independent evaluator, and the statistical analysis pipeline.
+Reference implementation of the architecture described in the BUTLER paper (Sections VI–XI): an emulator-backed synthetic marketplace, a Supervisor process with OS-level SIGKILL authority, an LLM[...]
 
 Short highlights
 - Ready-to-run experimental harness (stub backend smoke-tested).
